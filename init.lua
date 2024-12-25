@@ -9,7 +9,7 @@ require("packer").startup(function(use)
   use({
     "rose-pine/neovim",
     as = "rose-pine",
-    config = function()
+   config = function()
       vim.cmd("colorscheme rose-pine")
     end
   })
@@ -22,6 +22,12 @@ require("packer").startup(function(use)
   use({
     "L3MON4D3/LuaSnip",
     run = "make install_jsregexp"
+  })
+  use("nvim-lua/plenary.nvim")
+  use({
+    "ThePrimeagen/harpoon",
+    branch = "harpoon2",
+    requires = {{"nvim-lua/plenary.nvim"}}
   })
 end)
 
