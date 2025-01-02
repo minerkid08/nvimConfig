@@ -23,6 +23,8 @@ require("packer").startup(function(use)
     "L3MON4D3/LuaSnip",
     run = "make install_jsregexp"
   })
+  use({ "Shougo/deoplete.nvim" })
+  use({ "beeender/Comrade" })
 end)
 
 vim.opt.tabstop = 2
