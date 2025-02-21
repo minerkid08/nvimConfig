@@ -9,7 +9,7 @@ require("packer").startup(function(use)
   use({
     "rose-pine/neovim",
     as = "rose-pine",
-   config = function()
+    config = function()
       vim.cmd("colorscheme rose-pine")
     end
   })
@@ -27,8 +27,17 @@ require("packer").startup(function(use)
   use({
     "ThePrimeagen/harpoon",
     branch = "harpoon2",
-    requires = {{"nvim-lua/plenary.nvim"}}
+    requires = { { "nvim-lua/plenary.nvim" } }
   })
+
+  use({
+    "mfussenegger/nvim-dap",
+    requires = {
+      { "rcarriga/nvim-dap-ui" },
+      { "theHamsta/nvim-dap-virtual-text" },
+      { "nvim-neotest/nvim-nio" }
+    }
+  });
 end)
 
 vim.opt.tabstop = 2
