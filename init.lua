@@ -6,6 +6,7 @@ vim.cmd [[packadd packer.nvim]]
 require("packer").startup(function(use)
   use("wbthomason/packer.nvim")
   use({ "nvim-telescope/telescope.nvim", requires = { { "nvim-lua/plenary.nvim" } } })
+  use({ 'nvim-telescope/telescope-ui-select.nvim' })
   use({
     "rose-pine/neovim",
     as = "rose-pine",
