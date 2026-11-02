@@ -1,6 +1,6 @@
-require'nvim-treesitter.configs'.setup {
+require'nvim-treesitter'.setup {
   -- A list of parser names, or "all" (the listed parsers MUST always be installed)
-  ensure_installed = { "cpp", "lua", "javascript", "markdown", "markdown_inline" },
+  ensure_installed = { "c", "cpp", "lua", "markdown", "markdown_inline", "json" },
 
   -- Install parsers synchronously (only applied to `ensure_installed`)
   sync_install = false,
