@@ -168,7 +168,7 @@ if (file ~= nil) then
 	file:close();
 	local schemas = json.parse(data);
 	if (schemas ~= nil) then
-		for k, v in pairs(schemas) do
+		for _, v in pairs(schemas) do
 			v.url = cwd .. "/" .. v.url;
 		end
 		vim.lsp.config("jsonls", {
